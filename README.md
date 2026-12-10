@@ -210,7 +210,7 @@ Builder pattern, factories, repositories, CRUD, domain models, and tests.
 
 <div align="center">
 
-<img width="520" src="./img/contributions-current-year.svg" alt="Current-year GitHub contribution total" />
+<img width="520" src="./img/contributions-current-year.svg" alt="Current-year GitHub commit total" />
 
 <img height="185" src="https://streak-stats.demolab.com?user=damienswarts23&theme=radical&hide_border=true&background=050505&ring=FF0055&fire=FFEA00&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E" />
 
