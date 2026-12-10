@@ -29,15 +29,13 @@ jobs:
               query($login: String!, $from: DateTime!, $to: DateTime!) {
                 user(login: $login) {
                   contributionsCollection(from: $from, to: $to) {
-                    contributionCalendar {
-                      totalCommitContributions
-                    }
+                    totalCommitContributions
                   }
                 }
               }`;
 
             const data = await github.graphql(query, { login, from, to });
-            const total = data.user.contributionsCollection.contributionCalendar.totalCommitContributions;
+            const total = data.user.contributionsCollection.totalCommitContributions;
             const year = now.getUTCFullYear();
 
             const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="${total} GitHub commits in ${year}">
