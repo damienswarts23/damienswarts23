@@ -15,7 +15,7 @@ jobs:
       - name: Check out profile repository
         uses: actions/checkout@v4
 
-      - name: Generate current-year contribution card
+      - name: Generate current-year commit card
         uses: actions/github-script@v7
         with:
           github-token: ${{ secrets.PAT_TOKEN }}
@@ -30,21 +30,21 @@ jobs:
                 user(login: $login) {
                   contributionsCollection(from: $from, to: $to) {
                     contributionCalendar {
-                      totalContributions
+                      totalCommitContributions
                     }
                   }
                 }
               }`;
 
             const data = await github.graphql(query, { login, from, to });
-            const total = data.user.contributionsCollection.contributionCalendar.totalContributions;
+            const total = data.user.contributionsCollection.contributionCalendar.totalCommitContributions;
             const year = now.getUTCFullYear();
 
-            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="${total} GitHub contributions in ${year}">
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150" role="img" aria-label="${total} GitHub commits in ${year}">
               <rect width="520" height="150" rx="12" fill="#050505"/>
-              <text x="26" y="38" fill="#FF0055" font-family="Arial,sans-serif" font-size="20" font-weight="700">${year} GitHub Contributions</text>
+              <text x="26" y="38" fill="#FF0055" font-family="Arial,sans-serif" font-size="20" font-weight="700">${year} GitHub Commits</text>
               <text x="26" y="103" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="54" font-weight="700">${total.toLocaleString("en-US")}</text>
-              <text x="28" y="128" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">Contribution graph total · Updated daily</text>
+              <text x="28" y="128" fill="#8B949E" font-family="Arial,sans-serif" font-size="12">Commits authored this year · Updated daily</text>
               <circle cx="454" cy="83" r="34" fill="none" stroke="#292929" stroke-width="7"/>
               <circle cx="454" cy="83" r="34" fill="none" stroke="#00F5FF" stroke-width="7" stroke-dasharray="12 8" stroke-linecap="round"/>
               <path d="M442 83h24M454 71v24" stroke="#FF0055" stroke-width="3" stroke-linecap="round"/>
