@@ -210,7 +210,7 @@ Builder pattern, factories, repositories, CRUD, domain models, and tests.
 
 <div align="center">
 
-<img height="185" src="https://github-readme-stats-fast.vercel.app/api?username=damienswarts23&show_icons=true&theme=radical&hide_border=true&bg_color=050505&title_color=FF0055&text_color=C9D1D9&icon_color=00F5FF&include_all_commits=true" />
+<img width="520" src="./img/contributions-current-year.svg" alt="Current-year GitHub contribution total" />
 
 <img height="185" src="https://streak-stats.demolab.com?user=damienswarts23&theme=radical&hide_border=true&background=050505&ring=FF0055&fire=FFEA00&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E" />
 
