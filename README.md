@@ -1,297 +1,191 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=360&color=gradient&customColorList=0,2,12,20,24,30&text=DAMIEN%20SWARTS&fontSize=85&fontColor=E6EDF3&animation=twinkling&desc=SYSTEM%20BREACH%20%7C%20CODE%20MODE%20%7C%20NO%20LIMITS&descSize=22&descAlignY=72" />
+# damien swarts
 
+*not tied to a stack. just here to build.*
 
+![](https://img.shields.io/badge/cape_town-SA-7C3AED?style=for-the-badge&labelColor=1F2937)
+![](https://img.shields.io/badge/final--year-ICT_@_CPUT-EC4899?style=for-the-badge&labelColor=1F2937)
+![](https://img.shields.io/badge/open_to-work-10B981?style=for-the-badge&labelColor=1F2937)
 
-<img src="https://readme-typing-svg.demolab.com?font=Black+Ops+One&size=32&pause=350&color=FF0055&center=true&vCenter=true&width=1100&lines=%E2%9A%A0+SYSTEM+OVERRIDE+DETECTED...;%F0%9F%92%A5+REAL-WORLD+SYSTEMS+LOADING...;%E2%9A%A1+BUGS+ARE+BEING+HUNTED...;%F0%9F%A7%A0+MINDSET:+LOCKED+IN...;%F0%9F%94%A5+BUILDING+UNTIL+IT+HITS...;%F0%9F%9A%80+NEXT+LEVEL+INCOMING..." />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/STATUS-SYSTEM%20OVERRIDE-FF0055?style=for-the-badge&labelColor=050505" />
-<img src="https://img.shields.io/badge/MODE-CHAOS%20BUILD-00F5FF?style=for-the-badge&labelColor=050505" />
-<img src="https://img.shields.io/badge/ENERGY-MAXIMUM-39FF14?style=for-the-badge&labelColor=050505" />
-<img src="https://img.shields.io/badge/DEBUGGING-WARZONE-FFEA00?style=for-the-badge&labelColor=050505" />
+[portfolio](https://damien-swarts.pages.dev) · [linkedin](https://www.linkedin.com/in/damien-swarts-dev/) · [instagram](https://www.instagram.com/damien__swarts/) · [x](https://x.com/damienswarts23)
 
 </div>
 
----
+<br>
 
-<div align="center">
+> [!TIP]
+> **currently building Localy**, a full-stack booking platform with Spring Boot, React and Supabase. scroll down to see it.
 
-# ⚠️⚡ WELCOME TO THE BUILD ZONE ⚡⚠️
-
-```txt
-██████╗  █████╗ ███╗   ███╗██╗███████╗███╗   ██╗
-██╔══██╗██╔══██╗████╗ ████║██║██╔════╝████╗  ██║
-██║  ██║███████║██╔████╔██║██║█████╗  ██╔██╗ ██║
-██║  ██║██╔══██║██║╚██╔╝██║██║██╔══╝  ██║╚██╗██║
-██████╔╝██║  ██║██║ ╚═╝ ██║██║███████╗██║ ╚████║
-╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚══════╝╚═╝  ╚═══╝
-```
-
-</div>
-
----
-
-# 🧬 SYSTEM IDENTITY
-
-```bash
-┌──(damien㉿dev-machine)-[~/profile]
-└─$ whoami --full-send
-
-NAME        : Damien Swarts
-LOCATION    : Atlantis, Cape Town
-ROLE        : Software Developer
-EDUCATION   : ICT Applications Development @ CPUT
-MISSION     : Build real systems that actually work
-STATUS      : Learning. Building. Breaking. Fixing. Repeating.
-ENERGY      : Unstable but productive
-```
-
----
-
-# 💥 CORE DIRECTIVES
+<br>
 
 <table>
 <tr>
-<td width="50%">
+<td width="62%" valign="top">
 
-```diff
-+ BUILD WHEN IT IS EASY.
-+ BUILD WHEN IT BREAKS.
-+ BUILD WHEN IT MAKES NO SENSE.
-+ BUILD WHEN THE ERROR LOOKS PERSONAL.
-+ BUILD UNTIL IT WORKS.
-```
+### 👋 hey
+
+i'm damien, a developer from atlantis, cape town. i'm in my final year of a diploma in ICT: Applications Development at CPUT, and i freelance on the side.
+
+i build full-stack web apps, REST APIs and desktop software, mostly in java and react. i like taking an idea, designing the database, wiring up the backend and shipping something people can actually use.
+
+if you need a site, an app or a custom system, [message me](https://damien-swarts.pages.dev/contact) or [book a call](https://calendar.app.google/CBDcYr8PAz9dyjGC9).
 
 </td>
+<td width="38%" valign="top">
 
-<td width="50%">
+### ⚡ quick facts
 
-```yaml
-combat_mode:
-  fear: disabled
-  excuses: deleted
-  focus: unstable_high
-  bugs: hunted
-  pressure: accepted
-  consistency: always_on
-```
+📍 atlantis, cape town
+🎓 CPUT, expected 2026
+💻 java · react · sql
+🛠️ junior dev + freelancer
+🟢 open to junior roles
+⚽ soccer & rugby
+🌿 nature
 
 </td>
 </tr>
 </table>
 
----
-
-# 🚨 DEV PROFILE.EXE
-
-```javascript
-const damien = {
-  role: "Software Developer",
-  mindset: "Consistency over mood",
-  currentState: "Building under pressure",
-  specialty: "Turning broken ideas into working systems",
-  weakness: "One small missing semicolon can ruin my night",
-  strength: "I come back and fix it anyway",
-
-  execute() {
-    return "Code. Break. Debug. Upgrade. Repeat.";
-  }
-};
-
-console.log("SYSTEM ONLINE:", damien.execute());
-```
-
----
-
-# 🧨 TECH LOADOUT
-
-<div align="center">
-
-## ⚡ FRONTEND BLAST
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&perline=5" />
-
 <br>
 
-## 🧠 BACKEND ENGINE
-
-<img src="https://skillicons.dev/icons?i=java,python,cs,php,nodejs&perline=5" />
-
-<br>
-
-## 🗄️ DATA CORE
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&perline=3" />
-
-<br>
-
-## 🛠️ DEV WEAPONS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,idea,figma,postman,npm,maven&perline=9" />
-
-</div>
-
----
-
-# 🕹️ ACTIVE CHAOS MISSIONS
+## 🚀 projects
 
 <table>
 <tr>
-<td width="50%">
+<td colspan="2" valign="top">
 
-## 🏠 STAYHUB
+**📅 Localy** &nbsp; ![](https://img.shields.io/badge/IN_DEVELOPMENT-F59E0B?style=flat-square)
 
-```txt
-[████████░░] 80% LOADING...
-TYPE   : Accommodation Platform
-STACK  : PHP + MySQL
-STATUS : Under Construction
-```
+a SaaS booking platform with its own interface for customers, business owners and managers, employees, and platform admins. it handles services, employee availability, bookings, notifications, ratings and notice posts. the fun part is the rules: no bookings in the past, none outside working hours, no overlapping slots, all backed up by PostgreSQL constraints.
 
-Booking systems, rooms, users, admin control, and real-world platform logic.
-
-</td>
-
-<td width="50%">
-
-## 🍽️ CATERING MVP
-
-```txt
-[███████░░░] 70% LOADING...
-TYPE   : Business Workflow System
-STACK  : React + Supabase
-STATUS : MVP Build
-```
-
-Orders, consultations, invoices, manager dashboards, and customer flows.
+![](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-## 🏋️ GYM MANAGEMENT
+**🍽️ Mlangeni Grand Hospitality** &nbsp; ![](https://img.shields.io/badge/LIVE-10B981?style=flat-square)
 
-```txt
-[██████░░░░] 60% LOADING...
-TYPE   : Desktop Application
-STACK  : C# + MySQL
-STATUS : System Build
-```
+catering and events site built as a team. consultations, meeting scheduling, invoicing and payments for customers and admins. i worked across frontend, backend and database.
 
-User registration, plans, database saving, and desktop management logic.
+![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+[live](https://mlangeni-zeta.vercel.app) · [code](https://github.com/JoshBlack25/mlangeni)
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
+**🏠 StayHub** &nbsp; ![](https://img.shields.io/badge/LIVE-10B981?style=flat-square)
 
-## 🎓 STUDENT SYSTEM
+student accommodation platform. landlords register, list properties and review applications, students find places and book. i designed the database and wrote the server-side validation.
 
-```txt
-[█████████░] 90% LOADING...
-TYPE   : Java OOP System
-STACK  : Java + Maven
-STATUS : Academic Build
-```
+![](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-Builder pattern, factories, repositories, CRUD, domain models, and tests.
+[live](https://stayhub.infinityfreeapp.com) · [code](https://github.com/damienswarts23/StayHub)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**✅ SupaTudo** &nbsp; ![](https://img.shields.io/badge/LIVE-10B981?style=flat-square)
+
+minimal productivity app for tasks, daily planning, focus sessions and progress tracking. supabase handles login and saved data, deployed on vercel.
+
+![](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+[live](https://supatudo.vercel.app) · [code](https://github.com/damienswarts23/SupaTudo)
+
+</td>
+<td width="50%" valign="top">
+
+**🎓 RegiLearn** &nbsp; ![](https://img.shields.io/badge/ACADEMIC-06B6D4?style=flat-square)
+
+java desktop app for student registration and academic management. there's also a java OOP [backend](https://github.com/damienswarts23/StudentRegistrationSystem-Backend) for student registration.
+
+![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+[code](https://github.com/damienswarts23/RegiLearn)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🏫 Robinhill Special School** &nbsp; ![](https://img.shields.io/badge/LIVE-10B981?style=flat-square)
+
+website for an inclusive education school. &nbsp; [visit](https://robinhillspecialschool.co.za)
 
 </td>
 </tr>
 </table>
 
----
+<br>
 
-# 📊 DAMAGE REPORT
+## 🧰 what i work with
 
-<div align="center">
-
-<img height="185" src="https://github-readme-stats-fast.vercel.app/api?username=damienswarts23&show_icons=true&theme=radical&hide_border=true&bg_color=050505&title_color=FF0055&text_color=C9D1D9&icon_color=00F5FF" />
-
-<img height="185" src="https://streak-stats.demolab.com?user=damienswarts23&theme=radical&hide_border=true&background=050505&ring=FF0055&fire=FFEA00&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E" />
-
-<br><br>
-
-<img height="190" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=damienswarts23&layout=compact&theme=radical&hide_border=true&bg_color=050505&title_color=00F5FF&text_color=C9D1D9" />
-
-</div>
-
----
-
-# 🧠 MINDSET OVERDRIVE
-
-<div align="center">
-
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-
-</div>
-
-```txt
-I DO NOT WAIT UNTIL I FEEL READY.
-
-I BUILD UNTIL I BECOME READY.
-
-ERRORS ARE NOT STOP SIGNS.
-
-THEY ARE INSTRUCTIONS.
-
-PRESSURE DOES NOT BREAK ME.
-
-IT UPGRADES ME.
-```
-
-<div align="center">
-
-▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-
-</div>
-
----
-
-# ⚔️ SIDE QUESTS
-
-<div align="center">
-
-| ⚽ Soccer | 🏉 Rugby | 💻 Technology |
-|----------|----------|--------------|
-| 🌿 Nature | 🧠 Learning | 🚀 Self-Improvement |
-| 🔥 Discipline | 🎯 Focus | 🧩 Problem Solving |
-
-</div>
-
----
-
-# 🔗 ENTER THE MAINFRAME
-
-<div align="center">
-
-<a href="https://github.com/damienswarts23">
-  <img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=FF0055"/>
-</a>
-
-<a href="https://www.linkedin.com/in/damien-swarts-b8b192352/">
-  <img src="https://img.shields.io/badge/LINKEDIN-050505?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-```diff
-+ SYSTEM BREACH COMPLETE
-+ DEVELOPER ONLINE
-+ LIMITS REMOVED
-+ NEXT BUILD INCOMING
-```
+| | |
+| :-- | :-- |
+| **languages** | ![](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/C%23-9B4F96?style=flat-square&logo=csharp&logoColor=white) ![](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **web** | ![](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **backend** | ![](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![](https://img.shields.io/badge/REST_APIs-EC4899?style=flat-square) ![](https://img.shields.io/badge/JPA-7C3AED?style=flat-square) ![](https://img.shields.io/badge/JDBC-7C3AED?style=flat-square) ![](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![](https://img.shields.io/badge/Java_Sockets-ED8B00?style=flat-square) |
+| **desktop** | ![](https://img.shields.io/badge/Java_Swing-ED8B00?style=flat-square) ![](https://img.shields.io/badge/Windows_Forms-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **data** | ![](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **tools** | ![](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![](https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellijidea&logoColor=white) ![](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logoColor=white) ![](https://img.shields.io/badge/NetBeans-1B6AC6?style=flat-square&logo=apachenetbeanside&logoColor=white) ![](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white) ![](https://img.shields.io/badge/MySQL_Workbench-00758F?style=flat-square&logo=mysql&logoColor=white) |
+| **concepts** | OOP · CRUD · layered architecture · UML · ERDs · validation · unit testing · client-server · agile teamwork |
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=gradient&customColorList=0,2,12,20,24,30&text=ERROR%20404:%20LIMITS%20NOT%20FOUND&fontSize=32&fontColor=E6EDF3&animation=blinking" />
+## 🗺️ the journey
+
+```mermaid
+timeline
+    title how i got here
+    2021 : finished matric at SaxonSea Secondary
+    2022 : first job at Ludebe Services
+    2023 : Cisco certs : Linux Unhatched
+    2024 : started ICT at CPUT
+    2025 : built StayHub
+    2026 : Mlangeni Grand Hospitality : SupaTudo : Localy : final year
+```
+
+<details>
+<summary><b>🎓 education & certs</b></summary>
+<br>
+
+**Diploma in ICT: Applications Development**, CPUT (2024 – expected 2026). distinctions in Project 2 and Communications Networks Fundamentals 2.
+
+**National Senior Certificate**, SaxonSea Secondary School (2021)
+
+**Cisco (2023):** Introduction to IoT, Cybersecurity Essentials, Introduction to Cybersecurity, Introduction to Packet Tracer
+
+**Cisco / NDG (2023):** Linux Unhatched
+
+</details>
+
+<details>
+<summary><b>💼 work experience</b></summary>
+<br>
+
+**General Worker, Ludebe Services, Cape Town** (May – July 2022): delivered time-sensitive mail and documents, and helped with water-meter replacements. taught me reliability, teamwork and practical problem solving.
+
+</details>
+
+<br>
+
+> [!NOTE]
+> **how i work:** consistency over mood. errors aren't stop signs, they're instructions. biggest weakness: one missing semicolon can ruin my night. biggest strength: i come back and fix it anyway.
+
+<br>
+
+<div align="center">
+
+![](https://img.shields.io/badge/soccer-10B981?style=for-the-badge&labelColor=1F2937) ![](https://img.shields.io/badge/rugby-F59E0B?style=for-the-badge&labelColor=1F2937) ![](https://img.shields.io/badge/nature-06B6D4?style=for-the-badge&labelColor=1F2937) ![](https://img.shields.io/badge/learning-7C3AED?style=for-the-badge&labelColor=1F2937) ![](https://img.shields.io/badge/discipline-EC4899?style=for-the-badge&labelColor=1F2937)
+
+**want to build something together?**
+[portfolio](https://damien-swarts.pages.dev) · [contact](https://damien-swarts.pages.dev/contact) · [book a call](https://calendar.app.google/CBDcYr8PAz9dyjGC9)
 
 </div>
