@@ -25,7 +25,7 @@
 
 ### 👋 hey
 
-i'm damien, a developer from atlantis, cape town. i'm in my final year of a diploma in ICT: Applications Development at CPUT, and i freelance on the side.
+i'm damien, a developer from atlantis, cape town. i'm in my final year of a diploma in ICT: Applications Development at CPUT, after starting it at DUT in 2023 and transferring in 2024. i freelance on the side.
 
 i build full-stack web apps, REST APIs and desktop software, mostly in java and react. i like taking an idea, designing the database, wiring up the backend and shipping something people can actually use.
 
@@ -37,7 +37,7 @@ if you need a site, an app or a custom system, [message me](https://damien-swart
 ### ⚡ quick facts
 
 📍 atlantis, cape town
-🎓 CPUT, expected 2026
+🎓 CPUT, final year
 💻 java · react · sql
 🛠️ junior dev + freelancer
 🟢 open to junior roles
@@ -146,17 +146,19 @@ timeline
     title how i got here
     2021 : finished matric at SaxonSea Secondary
     2022 : first job at Ludebe Services
-    2023 : Cisco certs : Linux Unhatched
-    2024 : started ICT at CPUT
+    2023 : started my ICT diploma at DUT : Cisco certs : Linux Unhatched
+    2024 : transferred to CPUT
     2025 : built StayHub
-    2026 : Mlangeni Grand Hospitality : SupaTudo : Localy : final year
+    now : Mlangeni Grand Hospitality : SupaTudo : Localy : final year at CPUT
 ```
 
 <details>
 <summary><b>🎓 education & certs</b></summary>
 <br>
 
-**Diploma in ICT: Applications Development**, CPUT (2024 – expected 2026). distinctions in Project 2 and Communications Networks Fundamentals 2.
+**Diploma in ICT: Applications Development**
+- Cape Peninsula University of Technology (CPUT), 2024 – present
+- Durban University of Technology (DUT), 2023. First year of the same diploma, before transferring to CPUT.
 
 **National Senior Certificate**, SaxonSea Secondary School (2021)
 
